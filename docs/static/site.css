@@ -135,6 +135,7 @@ code { font: 500 .95em/1.5 ui-monospace, "Cascadia Mono", Consolas, monospace; d
   .keys-row { display: none; } #s7 .copy p { font-size: 1rem; }
   .stage { inset: 9svh 0 auto; height: 45svh; justify-content: center; } #s7 { padding-top: 58svh; } .watch { margin-bottom: 0; }
   .foot { justify-content: center; text-align: center; font-size: .875rem; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; width: 100%; } .row .btn { min-height: 2.6rem; padding: .3rem .8rem; font-size: .875rem; justify-content: center; text-align: center; } .btn img { width: 1.15rem; margin-inline-end: .45rem; }
 }
 /* phones on their side and very low windows */
 @media (max-height: 540px) and (orientation: landscape) {
